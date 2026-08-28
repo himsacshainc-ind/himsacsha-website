@@ -1,0 +1,144 @@
+/* ============================================
+   HIMSACSHA VENTURES — SHARED DESIGN TOKENS
+   Used across all website versions
+   ============================================ */
+
+:root {
+  /* Brand Colors - Derived from logo */
+  --brand-yellow: #FFC72C;
+  --brand-yellow-dark: #E6B425;
+  --brand-yellow-light: #FFD65A;
+  --brand-red: #E63946;
+  --brand-red-dark: #C1121F;
+  --brand-red-light: #FF5A5F;
+  --brand-dark: #0B1523;
+  --brand-darker: #060D14;
+
+  /* Surface Colors */
+  --bg-primary: #0B1523;
+  --bg-secondary: #111A2E;
+  --bg-tertiary: #1A2540;
+  --bg-card: rgba(255, 255, 255, 0.03);
+  --bg-glass: rgba(255, 255, 255, 0.05);
+  --bg-glass-strong: rgba(255, 255, 255, 0.1);
+
+  /* Text Colors */
+  --text-primary: #FFFFFF;
+  --text-secondary: rgba(255, 255, 255, 0.7);
+  --text-muted: rgba(255, 255, 255, 0.4);
+  --text-disabled: rgba(255, 255, 255, 0.2);
+
+  /* Border Colors */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-default: rgba(255, 255, 255, 0.15);
+  --border-strong: rgba(255, 199, 44, 0.3);
+  --border-focus: #FFC72C;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 40px rgba(255, 199, 44, 0.3);
+  --shadow-glow-red: 0 0 40px rgba(230, 57, 70, 0.3);
+  --shadow-inner: inset 0 2px 8px rgba(0, 0, 0, 0.3);
+
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, #FFC72C 0%, #E63946 100%);
+  --gradient-reverse: linear-gradient(135deg, #E63946 0%, #FFC72C 100%);
+  --gradient-gold: linear-gradient(90deg, #FFC72C 0%, #FFD94D 50%, #FFC72C 100%);
+  --gradient-dark: linear-gradient(135deg, #0B1523 0%, #111A2E 50%, #0B1523 100%);
+  --gradient-card: linear-gradient(135deg, rgba(255,199,44,0.08) 0%, rgba(230,57,70,0.04) 100%);
+  --gradient-hero: radial-gradient(ellipse at 20% 20%, rgba(255,199,44,0.12) 0%, transparent 50%),
+                   radial-gradient(ellipse at 80% 80%, rgba(230,57,70,0.08), transparent 50%),
+                   radial-gradient(ellipse at 50% 50%, rgba(255,255,255,0.02), transparent 70%);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  /* Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-2xl: 28px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  --duration-fast: 150ms;
+  --duration-base: 250ms;
+  --duration-slow: 400ms;
+  --duration-slower: 600ms;
+
+  /* Z-Index Scale */
+  --z-bg: 0;
+  --z-content: 1;
+  --z-nav: 100;
+  --z-modal: 200;
+  --z-tooltip: 300;
+  --z-toast: 400;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ============================================
+   BASE RESET
+   ============================================ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+body {
+  font-family: var(--font-body);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+a { color: inherit; text-decoration: none; transition: all 0.2s ease; }
+img { max-width: 100%; display: block; }
+ul { list-style: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+input, textarea, select { font-family: inherit; font-size: inherit; }
+h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 700; color: var(--text-primary); line-height: 1.1; margin: 0; }
+p { color: var(--text-secondary); line-height: 1.7; }
+
+/* Layout */
+.wrap { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+.section { padding: 120px 0; position: relative; }
+@media (max-width: 768px) { .section { padding: 80px 0; } }
+
+/* Scroll Progress */
+.scroll-progress {
+  position: fixed; top: 0; left: 0; height: 3px;
+  background: linear-gradient(90deg, var(--brand-yellow), var(--brand-red));
+  z-index: 9999; transform-origin: left; transform: scaleX(0);
+  box-shadow: 0 0 10px var(--brand-yellow);
+}
+
+/* Focus Styles */
+:focus-visible { outline: 2px solid var(--border-focus); outline-offset: 2px; }
